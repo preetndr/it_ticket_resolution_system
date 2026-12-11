@@ -1,2 +1,6 @@
-/.venv
-LINKS.md
+.venv/
+data/*
+!data/.gitkeep
+misc/
+.env
+
